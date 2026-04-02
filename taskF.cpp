@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
-
 using namespace std;
+
 template <typename Type, typename Compare = std::less<Type>>
 void heapify(vector<Type>& arr, int i, int n, Compare compare = Compare()) {
   int root = i;
